@@ -50,7 +50,6 @@ When external stimulus is enabled, wired connections are ignored and the AirPlay
 
 ## HouseCurve on macOS
 
-HouseCurve _can_ be used on a macOS computer with Apple silicon (ex M1 chipset), however it is not currently supported.  Audio input/output must be controlled through the system sound settings, not the app itself.  Mac microphones have not been tested for use with HouseCurve. An external microphone is recommended.
-
+HouseCurve _can_ be used on a macOS computer with Apple silicon (ex M1 chipset) though it is not recommended.  Audio input/output must be controlled through the system sound settings, not the app itself.  An external microphone is required, macbook microphones (etc) have not been tested.  Due to the nature of running an iPad application on macOS, sometimes the audio system doesn't play nice.  You may need to tap measure more than once to make it work.
 
 
